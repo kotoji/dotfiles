@@ -4,10 +4,10 @@
 
 # override
 alias cat='bat --style=plain --theme=Nord'
-alias ls='eza'
-alias la='eza -a'
-alias ll='eza -lgho'
-alias lla='eza -algho'
+alias ls='eza -Hhi'
+alias la='ls -a'
+alias ll='ls -lgo'
+alias lla='ll -a'
 alias lt='eza --tree'
 alias ..='cd ..'
 alias ...='cd ../..'
