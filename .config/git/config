@@ -19,7 +19,7 @@
 [push]
   default = upstream
 [merge]
-  conflictstyle = diff3
+  conflictstyle = zdiff3
 [diff]
   colorMoved =default
 [color]
@@ -51,5 +51,5 @@
   current = branch --show-current
   conflicts = diff --name-only --diff-filter=U
   pclone = clone --filter=blob:none
-  rm-blobs = repack -ad --filter=blob:none --filter-to=pack --no-write-bitmap-index
+  rm-blobs = repack -ad --filter=blob:none --filter-to=blob-backup_pack --no-write-bitmap-index
 
