@@ -23,7 +23,7 @@ function install_fish() {
   # env.fish はホストごとに設定を用意する
   env_template="$dst/conf.d/template/env.fish.$HOSTNAME"
   if [ ! -e "$env_template" ]; then
-    touch "$env_template"
+    cp "$dst/conf.d/template/env.fish.example" "$env_template"
   fi
   if [ ! -e "$dst/conf.d/env.fish" ]; then
     ln -sv "$env_template" "$dst/conf.d/env.fish"

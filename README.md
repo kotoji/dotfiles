@@ -12,7 +12,8 @@ $ ./install.sh
 ### fish
 環境変数設定はホストごとに`.config/fish/conf.d/template/env.fish.<hostname>`という名前で分けて管理する。  
 インストール時に`.config/fish/conf.d/env.fish`へシンボリックリンクが張られる。  
-(ホストごとの設定ファイルが存在しない場合は空のファイルを作成したあとでシンボリックリンクを張る。)
+(ホストごとの設定ファイルが存在しない場合は空のファイルを作成したあとでシンボリックリンクを張る。)  
+`env.fish.<hostname>`はwebhook URL等の秘密情報を含みうるため`.gitignore`で除外している。書き方の参考には`.config/fish/conf.d/template/env.fish.example`を見ること。
 
 ### git
 `~/.config/git/config.user` を作成する必要がある。  

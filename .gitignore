@@ -2,5 +2,9 @@
 /.config/fish/conf.d/env.fish
 /.config/fish/fish_variables
 
+# fish: host-specific env files may contain secrets (webhook URLs, etc.)
+/.config/fish/conf.d/template/env.fish.*
+!/.config/fish/conf.d/template/env.fish.example
+
 # git
 /.config/git/config.user
