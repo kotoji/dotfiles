@@ -51,8 +51,13 @@ function install_tmux_conf() {
   create_symlink "$PWD/.config/powerline" "$HOME/.config/powerline"
 }
 
+function install_ghostty() {
+  create_symlink "$PWD/.config/ghostty" "$HOME/.config/ghostty"
+}
+
 install_fish
 install_git
 install_ideavimrc
 install_vimrc
 install_tmux_conf
+install_ghostty

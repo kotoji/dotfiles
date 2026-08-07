@@ -1,0 +1,32 @@
+#theme = "Nord"
+#theme = "Whimsy"
+#theme = "TokyoNight Moon"
+theme = "nightfox"
+
+command = /opt/homebrew/bin/fish --login --interactive
+
+# meta key
+macos-option-as-alt = right
+
+# font
+font-size = 17
+font-style = regular
+font-thicken = false
+font-thicken-strength = 64
+# alpha-blending = native|linear|linear-corrected
+alpha-blending = native
+bold-is-bright = true
+#font-feature = +calt, +liga, +dlig
+font-family = "Inconsolata Nerd Font Mono"
+font-family = "JetBrainsMono Nerd Font Mono"
+font-family = "Hiragino Kaku Gothic ProN"
+#font-family = "FiraCode Nerd Font Mono"
+
+# for MX Master 4
+macos-auto-secure-input = false
+
+# 
+clipboard-paste-protection = false
+copy-on-select = clipboard
+
+#shell-integration-features = ssh-terminfo,ssh-env
