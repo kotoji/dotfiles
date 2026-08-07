@@ -1,6 +1,6 @@
 ## dotfiles
 
-`.ssh/config` は管理しない (怖いので)
+`.ssh/config` は管理しない。理由は怖いから。
 
 ## 使い方
 
@@ -25,17 +25,15 @@ $ ./install.sh
 `~/.config/git/config.user` を作成する必要がある。  
 ユーザー設定はここに書く。
 
-### SpaceVim
-
-NeoVim で使う (vim では使わない)。
-SpaceVim 自体は別途導入する必要がある、念の為。
-
-### IntelliJ IDEA
-
-
 ### vim
-vim は NeoVim w/ SpaceVim を使いたくないとき用。
+
+素の vim を使う場合用の設定。
 
 ### ghostty
 
-macOS 以外では使わないが、それ以外の環境で設定ファイルが存在しても問題ないので OK です。
+ghostty は macOS 以外では使わないが、それ以外の環境でも設定ファイルが存在することによる害はないので問題ないです。
+一応 `~/.config/ghostty/config` はデフォルトで読まれるはずだが、念のため `ghostty +edit-config` で開かれる設定に次のように書いておくと確実。
+
+```
+config-file = ~/.config/ghostty/config
+```
