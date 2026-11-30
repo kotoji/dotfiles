@@ -6,11 +6,6 @@ function vi
     command vim $argv
 end
 
-function gwt
-    set -l GIT_CDUP_DIR (git rev-parse --show-cdup)
-    git worktree add {$GIT_CDUP_DIr}git-worktrees/{$argv[-1]} $argv
-end
-
 function claude-bedrock
     set -lx AWS_REGION ap-northeast-1
     set -lx AWS_PROFILE default
