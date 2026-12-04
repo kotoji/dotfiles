@@ -15,3 +15,4 @@ set -g fish_color_quote 98c78a #98c78a
 set -g fish_color_error e88b8a #e88b8a
 
 ulimit -n 65536
+set -g HOMEBREW_NO_PATH_SHADOW_CHECK 1
