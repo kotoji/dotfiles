@@ -26,3 +26,7 @@ function git-bloblessify
     git config remote.origin.partialclonefilter blob:none
     echo 'exec `rm pack-*.idx pack-*.pack pack-*.rev` yourself'
 end
+
+function cpwd
+    echo (pwd) | pbcopy
+end
